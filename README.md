@@ -48,3 +48,5 @@ Run the main orchestrator script. This script utilizes a custom C-binding stream
 python run_pipeline.py
 ```
 *Output: A console classification report (Precision, Recall, F1-Score) and a generated `confusion_matrix_results.png` heatmap visualization.*
+
+<img width="3000" height="2400" alt="confusion_matrix_results" src="https://github.com/user-attachments/assets/d4161df4-d965-434d-b686-bf36358ae085" />
